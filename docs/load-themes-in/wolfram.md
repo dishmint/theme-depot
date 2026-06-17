@@ -5,22 +5,36 @@ A single `.nbtheme` file holds both the light and dark variants.
 
 ## Install
 
-Copy the `.nbtheme` file into your user-level FrontEnd `Assets` directory:
+The FrontEnd only indexes `.nbtheme` files that live **alongside the built-in
+themes in the application bundle** — it does *not* scan the user-level
+`$UserBaseDirectory/SystemFiles/FrontEnd/Assets`. Copy the file into the bundle:
 
 ```sh
-mkdir -p ~/Library/Wolfram/SystemFiles/FrontEnd/Assets
-cp wolfram/future-earth/"Future Earth.nbtheme" ~/Library/Wolfram/SystemFiles/FrontEnd/Assets/
+sudo cp wolfram/future-earth/"Future Earth.nbtheme" \
+  /Applications/Wolfram.app/Contents/SystemFiles/FrontEnd/Assets/
 ```
 
-> The exact path is `FileNameJoin[{$UserBaseDirectory, "SystemFiles", "FrontEnd", "Assets"}]`.
-> Built-in themes live alongside the app in
-> `/Applications/Wolfram.app/Contents/SystemFiles/FrontEnd/Assets/`.
+> `sudo` is required: macOS App Management protects signed apps in
+> `/Applications`. Grant your terminal **App Management** access if prompted.
+
+Caveats for the bundle location:
+
+- Writing into the bundle **invalidates Wolfram's code signature**. In practice
+  the FrontEnd still launches fine, but be aware of it.
+- The file is **removed on every Wolfram update** — re-copy after upgrading.
 
 ## Activate
 
-1. Restart the Wolfram FrontEnd (or evaluate `FrontEndExecute[FrontEndToken["RebuildFrontEndCache"]]`).
+1. **Fully quit and relaunch** the Wolfram app (Cmd+Q — the theme list is built
+   at launch, so closing the window or `RebuildFrontEndCache` is not enough).
 2. Open **Preferences** > **Appearance** > **Theme**.
 3. Select **Future Earth**.
+
+To confirm the FrontEnd sees it, evaluate:
+
+```wolfram
+FrontEnd`Private`SortedNotebookThemeExpressions[] /. t_Association :> t["Name"]
+```
 
 The theme follows the notebook's light/dark mode automatically (controlled by the
 `LightDark` option), using `LightModeColors` or `DarkModeColors` as appropriate.
