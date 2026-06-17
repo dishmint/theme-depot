@@ -9,7 +9,7 @@
 
   "LightModeColors" -> <|
     "Foreground"     -> LABColor[0.099, 0.006, -0.021],
-    "Background"     -> LABColor[0.993, -0.026, 0.003],
+    "Background"     -> LABColor[0.971, 0.001, 0.101],
     "Accent0"        -> LABColor[0.532, 0.155, 0.568],  (* Title *)
     "Accent1"        -> LABColor[0.532, 0.155, 0.568],  (* Section 1 *)
     "Accent2"        -> LABColor[0.357, -0.115, 0.133],  (* Section 2 *)
@@ -25,15 +25,15 @@
     "Syntax3"        -> LABColor[0.357, -0.115, 0.133],  (* Strings *)
     "Syntax4"        -> LABColor[0.512, -0.127, 0.148],  (* Local vars in Module and With *)
     "Syntax5"        -> LABColor[0.492, 0.014, 0.029],  (* Comments *)
-    "Syntax6"        -> LABColor[0.930, -0.011, 0.004],  (* Function head highlights *)
-    "Syntax7"        -> LABColor[0.905, -0.001, 0.114],  (* Matching bracket highlights *)
+    "Syntax6"        -> LABColor[0.907, 0.002, 0.091],  (* Function head highlights *)
+    "Syntax7"        -> LABColor[0.884, 0.016, 0.198],  (* Matching bracket highlights *)
     "Syntax8"        -> LABColor[0.099, 0.006, -0.021],  (* Defined symbols *)
     "SyntaxError1"   -> LABColor[0.499, 0.630, 0.409],  (* Extra arguments *)
     "SyntaxError2"   -> LABColor[0.466, 0.439, 0.229],  (* Syntax errors *)
     "SyntaxError3"   -> LABColor[0.499, 0.630, 0.409],  (* Emphasized syntax errors *)
     "SyntaxError4"   -> LABColor[0.532, 0.155, 0.568],  (* Scope conflicts *)
-    "SyntaxError5"   -> LABColor[0.900, 0.055, 0.025],  (* Mismatched function head highlights *)
-    "SyntaxError6"   -> LABColor[0.861, 0.130, 0.053]  (* Mismatched bracket highlights *)
+    "SyntaxError5"   -> LABColor[0.878, 0.071, 0.110],  (* Mismatched function head highlights *)
+    "SyntaxError6"   -> LABColor[0.842, 0.147, 0.135]  (* Mismatched bracket highlights *)
   |>,
 
   "DarkModeColors" -> <|
