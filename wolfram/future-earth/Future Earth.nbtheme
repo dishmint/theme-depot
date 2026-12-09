@@ -1,0 +1,68 @@
+(* Definition for "Future Earth" theme *)
+(* An earthy, warm palette with light and dark variants. *)
+(* Root theme (no "ParentTheme" key). Drop into a FrontEnd "Assets" *)
+(* directory so it appears under Preferences > Appearance > Theme. *)
+
+<|
+
+  "Name" -> "Future Earth",
+
+  "LightModeColors" -> <|
+    "Foreground"     -> LABColor[0.099, 0.006, -0.021],
+    "Background"     -> LABColor[0.971, 0.001, 0.101],
+    "Accent0"        -> LABColor[0.532, 0.155, 0.568],  (* Title *)
+    "Accent1"        -> LABColor[0.532, 0.155, 0.568],  (* Section 1 *)
+    "Accent2"        -> LABColor[0.357, -0.115, 0.133],  (* Section 2 *)
+    "Accent3"        -> LABColor[0.492, 0.014, 0.029],  (* Cell Labels / Brackets *)
+    "Accent4"        -> LABColor[0.356, -0.120, -0.148],  (* Entities *)
+    "Accent5"        -> LABColor[0.532, 0.155, 0.568],  (* Quantities *)
+    "Accent6"        -> LABColor[0.357, -0.115, 0.133],  (* Chat Cells *)
+    "Accent7"        -> LABColor[0.544, -0.158, -0.176],  (* External Evaluate Cells *)
+    "Accent8"        -> LABColor[0.499, 0.630, 0.409],  (* Errors *)
+    "Accent9"        -> LABColor[0.356, -0.120, -0.148],  (* Hyperlinks *)
+    "Syntax1"        -> LABColor[0.356, -0.120, -0.148],  (* Undefined symbols *)
+    "Syntax2"        -> LABColor[0.532, 0.155, 0.568],  (* Local vars in Table, Plot, etc. *)
+    "Syntax3"        -> LABColor[0.357, -0.115, 0.133],  (* Strings *)
+    "Syntax4"        -> LABColor[0.512, -0.127, 0.148],  (* Local vars in Module and With *)
+    "Syntax5"        -> LABColor[0.492, 0.014, 0.029],  (* Comments *)
+    "Syntax6"        -> LABColor[0.907, 0.002, 0.091],  (* Function head highlights *)
+    "Syntax7"        -> LABColor[0.884, 0.016, 0.198],  (* Matching bracket highlights *)
+    "Syntax8"        -> LABColor[0.099, 0.006, -0.021],  (* Defined symbols *)
+    "SyntaxError1"   -> LABColor[0.499, 0.630, 0.409],  (* Extra arguments *)
+    "SyntaxError2"   -> LABColor[0.466, 0.439, 0.229],  (* Syntax errors *)
+    "SyntaxError3"   -> LABColor[0.499, 0.630, 0.409],  (* Emphasized syntax errors *)
+    "SyntaxError4"   -> LABColor[0.532, 0.155, 0.568],  (* Scope conflicts *)
+    "SyntaxError5"   -> LABColor[0.878, 0.071, 0.110],  (* Mismatched function head highlights *)
+    "SyntaxError6"   -> LABColor[0.842, 0.147, 0.135]  (* Mismatched bracket highlights *)
+  |>,
+
+  "DarkModeColors" -> <|
+    "Foreground"     -> LABColor[0.997, -0.015, 0.000],
+    "Background"     -> LABColor[0.099, 0.006, -0.021],
+    "Accent0"        -> LABColor[0.776, 0.203, 0.740],  (* Title *)
+    "Accent1"        -> LABColor[0.776, 0.203, 0.740],  (* Section 1 *)
+    "Accent2"        -> LABColor[0.548, -0.189, 0.207],  (* Section 2 *)
+    "Accent3"        -> LABColor[0.620, 0.012, 0.033],  (* Cell Labels / Brackets *)
+    "Accent4"        -> LABColor[0.544, -0.158, -0.176],  (* Entities *)
+    "Accent5"        -> LABColor[0.697, 0.135, 0.514],  (* Quantities *)
+    "Accent6"        -> LABColor[0.548, -0.189, 0.207],  (* Chat Cells *)
+    "Accent7"        -> LABColor[0.637, -0.150, -0.153],  (* External Evaluate Cells *)
+    "Accent8"        -> LABColor[0.599, 0.678, 0.413],  (* Errors *)
+    "Accent9"        -> LABColor[0.544, -0.158, -0.176],  (* Hyperlinks *)
+    "Syntax1"        -> LABColor[0.544, -0.158, -0.176],  (* Undefined symbols *)
+    "Syntax2"        -> LABColor[0.697, 0.135, 0.514],  (* Local vars in Table, Plot, etc. *)
+    "Syntax3"        -> LABColor[0.548, -0.189, 0.207],  (* Strings *)
+    "Syntax4"        -> LABColor[0.628, -0.124, 0.164],  (* Local vars in Module and With *)
+    "Syntax5"        -> LABColor[0.523, 0.010, 0.028],  (* Comments *)
+    "Syntax6"        -> LABColor[0.324, 0.008, 0.004],  (* Function head highlights *)
+    "Syntax7"        -> LABColor[0.393, 0.064, 0.257],  (* Matching bracket highlights *)
+    "Syntax8"        -> LABColor[0.997, -0.015, 0.000],  (* Defined symbols *)
+    "SyntaxError1"   -> LABColor[0.599, 0.678, 0.413],  (* Extra arguments *)
+    "SyntaxError2"   -> LABColor[0.599, 0.466, 0.229],  (* Syntax errors *)
+    "SyntaxError3"   -> LABColor[0.599, 0.678, 0.413],  (* Emphasized syntax errors *)
+    "SyntaxError4"   -> LABColor[0.697, 0.135, 0.514],  (* Scope conflicts *)
+    "SyntaxError5"   -> LABColor[0.329, 0.231, 0.094],  (* Mismatched function head highlights *)
+    "SyntaxError6"   -> LABColor[0.362, 0.399, 0.209]  (* Mismatched bracket highlights *)
+  |>
+
+|>
