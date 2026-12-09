@@ -39,6 +39,14 @@ FrontEnd`Private`SortedNotebookThemeExpressions[] /. t_Association :> t["Name"]
 The theme follows the notebook's light/dark mode automatically (controlled by the
 `LightDark` option), using `LightModeColors` or `DarkModeColors` as appropriate.
 
+**Saved output keeps the colors it was made with.** Some outputs, such as
+`Dataset`'s key column, choose their colors for the current light/dark mode
+when they are generated. Saved output (documentation examples, older
+notebooks) keeps those colors, so a Dataset made in light mode still shows a
+light-gray key column in dark mode. Re-evaluate the cell (Shift+Enter) to
+regenerate it. This isn't a theme problem, and no `.nbtheme` or `init.m`
+change is needed.
+
 ## Theme Structure
 
 Each variant defines the slots consumed by `ThemeColor[...]`:
