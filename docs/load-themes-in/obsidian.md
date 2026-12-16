@@ -42,6 +42,12 @@ Future Earth sets its own accent (yellow in dark, blue in light). If you pick
 an **Accent color** in **Settings** > **Appearance**, Obsidian uses yours
 instead. Clear it to get the theme's accent back.
 
+The accent only colors interface controls: toggles, checkboxes, buttons and
+sliders. Headings, links and tags keep the Future Earth palette whatever
+accent you pick. In dark mode the headings use the same yellow as the
+theme's accent, so they can look like the accent, but they don't change
+with it.
+
 ## Translucent Window
 
 On macOS, **Settings** > **Appearance** > **Advanced** > **Translucent window**
