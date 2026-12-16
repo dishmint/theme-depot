@@ -1,0 +1,251 @@
+/*
+ * Future Earth — an earthy, warm palette for Obsidian
+ *
+ * Dark mode uses color distinctions across syntax.
+ * Light mode leans on font weight (bold for functions, semibold for types)
+ * with minimal color.
+ *
+ * Palette matches helix/future-earth and ghostty/future-earth.
+ */
+
+/* ------------------------------------------------------------------ */
+/* Dark                                                                */
+/* ------------------------------------------------------------------ */
+
+.theme-dark {
+  /* Accent (yellow #FAB025). Obsidian's own accent setting still overrides this. */
+  --accent-h: 39;
+  --accent-s: 95%;
+  --accent-l: 56%;
+  --text-on-accent: #1B1B1E;
+  --text-on-accent-inverted: #FBFFFE;
+
+  /* Named colors (callouts, graph, canvas, color pickers) */
+  --color-red-rgb: 224, 107, 107;      --color-red: #E06B6B;
+  --color-orange-rgb: 212, 160, 74;    --color-orange: #D4A04A;
+  --color-yellow-rgb: 250, 176, 37;    --color-yellow: #FAB025;
+  --color-green-rgb: 107, 140, 94;     --color-green: #6B8C5E;
+  --color-cyan-rgb: 109, 163, 181;     --color-cyan: #6DA3B5;
+  --color-blue-rgb: 79, 139, 160;      --color-blue: #4F8BA0;
+  --color-purple-rgb: 154, 149, 144;   --color-purple: #9A9590;
+  --color-pink-rgb: 255, 77, 77;       --color-pink: #FF4D4D;
+
+  /* Backgrounds */
+  --background-primary: #1B1B1E;
+  --background-primary-alt: #222225;
+  --background-secondary: #1E1E21;
+  --background-secondary-alt: #27272A;
+  --background-modifier-border: #2B2B2F;
+  --background-modifier-border-hover: #393A3C;
+  --background-modifier-border-focus: #5C5C60;
+  --background-modifier-hover: rgba(57, 58, 60, 0.6);
+  --background-modifier-active-hover: rgba(57, 58, 60, 0.9);
+  --background-modifier-form-field: #1E1E21;
+  --background-modifier-error: #FF4D4D;
+  --background-modifier-success: #8A9E7A;
+
+  --interactive-normal: #27272A;
+  --interactive-hover: #393A3C;
+
+  /* Text */
+  --text-normal: #FBFFFE;
+  --text-muted: #B0ACA7;
+  --text-faint: #5C5C60;
+  --text-error: #FF4D4D;
+  --text-warning: #FAB025;
+  --text-success: #8A9E7A;
+  --text-selection: #393A3C;
+  --text-highlight-bg: rgba(250, 176, 37, 0.25);
+  --caret-color: #FAB025;
+
+  /* Headings */
+  --h1-color: #FAB025;
+  --h2-color: #FAB025;
+  --h3-color: #FAB025;
+  --h4-color: #FAB025;
+  --h5-color: #FAB025;
+  --h6-color: #FAB025;
+
+  /* Links and tags */
+  --link-color: #6DA3B5;
+  --link-color-hover: #4F8BA0;
+  --link-unresolved-color: #9A9590;
+  --link-external-color: #4F8BA0;
+  --link-external-color-hover: #6DA3B5;
+  --tag-color: #9A9590;
+  --tag-color-hover: #B0ACA7;
+  --tag-background: rgba(154, 149, 144, 0.12);
+  --tag-background-hover: rgba(154, 149, 144, 0.2);
+  --tag-border-color: transparent;
+
+  /* Prose details */
+  --list-marker-color: #E06B6B;
+  --blockquote-border-color: #9A9590;
+  --blockquote-color: #B0ACA7;
+  --hr-color: #2B2B2F;
+  --inline-code-color: #6B8C5E;
+
+  /* Code */
+  --code-background: #1E1E21;
+  --code-normal: #FBFFFE;
+  --code-comment: #5C5C60;
+  --code-function: #FAB025;
+  --code-keyword: #E06B6B;
+  --code-important: #FF4D4D;
+  --code-operator: #FBFFFE;
+  --code-property: #FBFFFE;
+  --code-punctuation: #B0ACA7;
+  --code-string: #6B8C5E;
+  --code-tag: #4F8BA0;
+  --code-value: #D4A04A;
+
+  /* Graph */
+  --graph-node: #B0ACA7;
+  --graph-node-focused: #FAB025;
+  --graph-node-tag: #D4A04A;
+  --graph-node-attachment: #6B8C5E;
+  --graph-node-unresolved: #5C5C60;
+  --graph-line: #393A3C;
+}
+
+/* ------------------------------------------------------------------ */
+/* Light                                                               */
+/* ------------------------------------------------------------------ */
+
+.theme-light {
+  /* Accent (blue #2D5A6B). Obsidian's own accent setting still overrides this. */
+  --accent-h: 196;
+  --accent-s: 41%;
+  --accent-l: 30%;
+  --text-on-accent: #FBFFFE;
+  --text-on-accent-inverted: #1B1B1E;
+
+  /* Named colors */
+  --color-red-rgb: 181, 75, 75;        --color-red: #B54B4B;
+  --color-orange-rgb: 168, 116, 13;    --color-orange: #A8740D;
+  --color-yellow-rgb: 168, 116, 13;    --color-yellow: #A8740D;
+  --color-green-rgb: 71, 89, 62;       --color-green: #47593E;
+  --color-cyan-rgb: 79, 139, 160;      --color-cyan: #4F8BA0;
+  --color-blue-rgb: 45, 90, 107;       --color-blue: #2D5A6B;
+  --color-purple-rgb: 121, 116, 112;   --color-purple: #797470;
+  --color-pink-rgb: 217, 54, 54;       --color-pink: #D93636;
+
+  /* Backgrounds */
+  --background-primary: #FBFFFE;
+  --background-primary-alt: #F1F2F0;
+  --background-secondary: #F6F6F3;
+  --background-secondary-alt: #E3E8E6;
+  --background-modifier-border: #E4E4E1;
+  --background-modifier-border-hover: #D2D6D4;
+  --background-modifier-border-focus: #B0B0AE;
+  --background-modifier-hover: rgba(227, 232, 230, 0.6);
+  --background-modifier-active-hover: rgba(227, 232, 230, 0.9);
+  --background-modifier-form-field: #FBFFFE;
+  --background-modifier-error: #D93636;
+  --background-modifier-success: #6B8060;
+
+  --interactive-normal: #F6F6F3;
+  --interactive-hover: #E3E8E6;
+
+  /* Text */
+  --text-normal: #1B1B1E;
+  --text-muted: #797470;
+  --text-faint: #B0B0AE;
+  --text-error: #D93636;
+  --text-warning: #A8740D;
+  --text-success: #47593E;
+  --text-selection: #E3E8E6;
+  --text-highlight-bg: rgba(250, 176, 37, 0.3);
+  --caret-color: #1B1B1E;
+
+  /* Headings: weight, not color */
+  --h1-color: #1B1B1E;
+  --h2-color: #1B1B1E;
+  --h3-color: #1B1B1E;
+  --h4-color: #1B1B1E;
+  --h5-color: #1B1B1E;
+  --h6-color: #1B1B1E;
+
+  /* Links and tags */
+  --link-color: #2D5A6B;
+  --link-color-hover: #4F8BA0;
+  --link-unresolved-color: #797470;
+  --link-external-color: #2D5A6B;
+  --link-external-color-hover: #4F8BA0;
+  --tag-color: #797470;
+  --tag-color-hover: #1B1B1E;
+  --tag-background: rgba(121, 116, 112, 0.1);
+  --tag-background-hover: rgba(121, 116, 112, 0.18);
+  --tag-border-color: transparent;
+
+  /* Prose details */
+  --list-marker-color: #B54B4B;
+  --blockquote-border-color: #797470;
+  --blockquote-color: #797470;
+  --hr-color: #E4E4E1;
+  --inline-code-color: #47593E;
+
+  /* Code */
+  --code-background: #F6F6F3;
+  --code-normal: #1B1B1E;
+  --code-comment: #B0B0AE;
+  --code-function: #1B1B1E;
+  --code-keyword: #B54B4B;
+  --code-important: #D93636;
+  --code-operator: #1B1B1E;
+  --code-property: #1B1B1E;
+  --code-punctuation: #797470;
+  --code-string: #47593E;
+  --code-tag: #2D5A6B;
+  --code-value: #1B1B1E;
+
+  /* Graph */
+  --graph-node: #797470;
+  --graph-node-focused: #2D5A6B;
+  --graph-node-tag: #A8740D;
+  --graph-node-attachment: #47593E;
+  --graph-node-unresolved: #B0B0AE;
+  --graph-line: #E4E4E1;
+}
+
+/* ------------------------------------------------------------------ */
+/* Shared rules                                                        */
+/* ------------------------------------------------------------------ */
+
+/* Inline code in green, like markup.raw.inline in the Helix theme */
+.markdown-rendered :not(pre) > code,
+.cm-s-obsidian span.cm-inline-code:not(.cm-formatting-code) {
+  color: var(--inline-code-color);
+}
+
+/* Light mode: bold functions, semibold types in reading view code blocks */
+.theme-light .markdown-rendered pre .token.function {
+  font-weight: 700;
+}
+
+.theme-light .markdown-rendered pre .token.class-name,
+.theme-light .markdown-rendered pre .token.builtin {
+  font-weight: 600;
+}
+
+/* Translucent window: keep it in dark mode, make light mode opaque.
+   Obsidian's app.css sets these to transparent !important when
+   .is-translucent is on; the longer selectors here win over it. */
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-ribbon.mod-primary,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-ribbon.mod-primary:before,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-split,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-tabs,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-tabs .workspace-leaf,
+.theme-light.is-translucent:not(.is-fullscreen) .sidebar-toggle-button,
+.theme-light.is-translucent:not(.is-fullscreen) .mod-primary-split .workspace-tab-header-container,
+.theme-light.is-translucent:not(.is-fullscreen) .mod-secondary-split .workspace-tab-header-container,
+.theme-light.is-translucent:not(.is-fullscreen) .mod-top .workspace-tab-header-container,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-sidedock-vault-profile {
+  background-color: var(--background-secondary) !important;
+}
+
+/* The editor area stays on the primary background */
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-split.mod-root,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-split.mod-root .workspace-leaf {
+  background-color: var(--background-primary) !important;
+}

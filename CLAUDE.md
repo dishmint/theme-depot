@@ -44,6 +44,10 @@ Plain-text config files (no extension) using `key = value` syntax. Each theme de
 
 Light and dark variants share the same palette structure but swap background/foreground and adjust color intensity for readability on each background.
 
+### Obsidian
+
+A theme folder with `manifest.json` (`name`, `version`, `minAppVersion`, `author`) and `theme.css`. Unlike the other apps, one `theme.css` holds both variants: dark under `.theme-dark`, light under `.theme-light`. It sets Obsidian's CSS variables (`--background-*`, `--text-*`, `--color-*` and `--color-*-rgb`, `--h1-color`…, `--link-*`, `--tag-*`, `--code-*`, `--graph-*`) and sets the accent through `--accent-h/s/l` so the user's own accent setting still wins. The installed folder name must match the manifest `name` ("Future Earth").
+
 ## Adding a New Theme
 
 1. Create `<app>/<theme-name>/<theme-name>-dark` and `<theme-name>-light`
