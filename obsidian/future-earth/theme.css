@@ -227,3 +227,25 @@
 .theme-light .markdown-rendered pre .token.builtin {
   font-weight: 600;
 }
+
+/* Translucent window: keep it in dark mode, make light mode opaque.
+   Obsidian's app.css sets these to transparent !important when
+   .is-translucent is on; the longer selectors here win over it. */
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-ribbon.mod-primary,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-ribbon.mod-primary:before,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-split,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-tabs,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-tabs .workspace-leaf,
+.theme-light.is-translucent:not(.is-fullscreen) .sidebar-toggle-button,
+.theme-light.is-translucent:not(.is-fullscreen) .mod-primary-split .workspace-tab-header-container,
+.theme-light.is-translucent:not(.is-fullscreen) .mod-secondary-split .workspace-tab-header-container,
+.theme-light.is-translucent:not(.is-fullscreen) .mod-top .workspace-tab-header-container,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-sidedock-vault-profile {
+  background-color: var(--background-secondary) !important;
+}
+
+/* The editor area stays on the primary background */
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-split.mod-root,
+.theme-light.is-translucent:not(.is-fullscreen) .workspace-split.mod-root .workspace-leaf {
+  background-color: var(--background-primary) !important;
+}

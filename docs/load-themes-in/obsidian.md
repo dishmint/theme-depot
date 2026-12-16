@@ -46,10 +46,11 @@ instead. Clear it to get the theme's accent back.
 
 On macOS, **Settings** > **Appearance** > **Advanced** > **Translucent window**
 makes the sidebars, ribbon and tab headers transparent, so the system blur
-shows through instead of the theme's colors. The sidebars then look darker
-than the theme, tinted by your wallpaper. The editor keeps the theme's
-background. Turn the setting off to see the theme's sidebar colors. Like
-themes, it is set per vault.
+shows through instead of the theme's colors. Future Earth keeps that blur in
+dark mode only. In light mode the theme paints its own colors back over it,
+because the blur over a dark wallpaper turns the sidebar a muted gray. The
+setting is per vault, and Obsidian may need a full restart (Cmd+Q) before it
+takes effect.
 
 ## Updating
 
