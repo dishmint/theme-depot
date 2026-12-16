@@ -42,6 +42,15 @@ Future Earth sets its own accent (yellow in dark, blue in light). If you pick
 an **Accent color** in **Settings** > **Appearance**, Obsidian uses yours
 instead. Clear it to get the theme's accent back.
 
+## Translucent Window
+
+On macOS, **Settings** > **Appearance** > **Advanced** > **Translucent window**
+makes the sidebars, ribbon and tab headers transparent, so the system blur
+shows through instead of the theme's colors. The sidebars then look darker
+than the theme, tinted by your wallpaper. The editor keeps the theme's
+background. Turn the setting off to see the theme's sidebar colors. Like
+themes, it is set per vault.
+
 ## Updating
 
 Copy the two files over the old ones, then reload the theme from
